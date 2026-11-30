@@ -1,0 +1,13 @@
+{
+  "incident_id": "INC-4822",
+  "service": "loyalty-api",
+  "environment": "prod-training",
+  "severity": "SEV2",
+  "fired_at": "2026-11-14T10:14:00Z",
+  "title": "loyalty-api 5xx rate above 5%",
+  "summary": "Points balance calls failing intermittently from the mobile app.",
+  "dependencies": [
+    "loyalty-db (PostgreSQL)",
+    "EKS node group ng-app-b"
+  ]
+}

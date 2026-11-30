@@ -1,0 +1,38 @@
+[
+  {
+    "id": "E1",
+    "ts": "2026-11-14T10:08:00Z",
+    "kind": "Warning",
+    "reason": "MemoryPressure",
+    "object": "node/ip-10-2-5-21",
+    "node": "ip-10-2-5-21",
+    "message": "Node memory above 97%; batch job reporting-export-7f9 consuming 11.2Gi without limits"
+  },
+  {
+    "id": "E2",
+    "ts": "2026-11-14T10:11:40Z",
+    "kind": "Warning",
+    "reason": "Evicted",
+    "object": "pod/loyalty-api-6d9-x2k",
+    "node": "ip-10-2-5-21",
+    "message": "The node was low on resource: memory. Evicted loyalty-api pod"
+  },
+  {
+    "id": "E3",
+    "ts": "2026-11-14T10:11:50Z",
+    "kind": "Warning",
+    "reason": "Evicted",
+    "object": "pod/loyalty-api-6d9-p8w",
+    "node": "ip-10-2-5-21",
+    "message": "The node was low on resource: memory. Evicted loyalty-api pod"
+  },
+  {
+    "id": "E4",
+    "ts": "2026-11-14T10:12:05Z",
+    "kind": "Warning",
+    "reason": "Evicted",
+    "object": "pod/loyalty-api-6d9-q4m",
+    "node": "ip-10-2-5-21",
+    "message": "The node was low on resource: memory. Evicted loyalty-api pod"
+  }
+]

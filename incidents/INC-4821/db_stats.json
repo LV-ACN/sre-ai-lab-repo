@@ -1,0 +1,51 @@
+{
+  "engine": "PostgreSQL 15",
+  "instance": "reservations-db-primary",
+  "pool": {
+    "id": "pool",
+    "max_connections_app": 30,
+    "peak_in_use": 30,
+    "waiting_requests_peak": 214,
+    "saturated_from": "2026-11-12T14:04:00Z"
+  },
+  "replication_lag_s": 0.4,
+  "locks": [],
+  "slow_queries": [
+    {
+      "id": "Q1",
+      "first_seen": "2026-11-12T14:03:20Z",
+      "fingerprint": "SELECT * FROM reservations WHERE guest_id = $1 AND check_in BETWEEN $2 AND $3",
+      "calls_per_min": 380,
+      "mean_ms": 1840,
+      "mean_ms_before": 11,
+      "plan": "Seq Scan on reservations (rows=4.2M)",
+      "plan_before": "Index Scan using idx_reservations_guest_checkin"
+    },
+    {
+      "id": "Q2",
+      "first_seen": "2026-11-12T09:10:00Z",
+      "fingerprint": "SELECT count(*) FROM audit_events WHERE created_at > $1",
+      "calls_per_min": 1,
+      "mean_ms": 640,
+      "mean_ms_before": 610,
+      "plan": "Seq Scan on audit_events",
+      "plan_before": "Seq Scan on audit_events"
+    }
+  ],
+  "schema_changes": [
+    {
+      "id": "S1",
+      "ts": "2026-11-12T14:03:00Z",
+      "migration": "0047_reservation_lookup",
+      "statement": "DROP INDEX idx_reservations_guest_checkin",
+      "applied_by": "reservations-api v2.14.0 startup"
+    },
+    {
+      "id": "S2",
+      "ts": "2026-11-12T14:03:00Z",
+      "migration": "0047_reservation_lookup",
+      "statement": "CREATE INDEX idx_reservations_property ON reservations(property_id)",
+      "applied_by": "reservations-api v2.14.0 startup"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "incident_id": "INC-4821",
+  "service": "reservations-api",
+  "environment": "prod-training",
+  "severity": "SEV2",
+  "fired_at": "2026-11-12T14:07:00Z",
+  "title": "reservations-api 5xx rate above 5% and p99 latency above 2s",
+  "summary": "Front-desk and call-centre users report reservation summary pages timing out.",
+  "dependencies": [
+    "reservations-db (PostgreSQL)",
+    "loyalty-preview-svc",
+    "EKS node group ng-app-a"
+  ]
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "id": "T1",
+    "ts": "2026-11-18T09:35:10Z",
+    "endpoint": "GET /availability",
+    "status": 500,
+    "duration_ms": 3050,
+    "spans": [
+      {
+        "name": "app.handler",
+        "component": "application",
+        "ms": 38
+      },
+      {
+        "name": "db.query room_inventory",
+        "component": "database",
+        "ms": 3001
+      }
+    ]
+  }
+]

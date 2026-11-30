@@ -1,0 +1,24 @@
+[
+  {
+    "id": "D1",
+    "ts": "2026-11-12T14:02:00Z",
+    "service": "reservations-api",
+    "type": "release",
+    "version": "v2.14.0",
+    "change": "Adds loyalty points preview to the reservation summary response",
+    "includes_migrations": [
+      "0047_reservation_lookup"
+    ],
+    "author": "team-reservations"
+  },
+  {
+    "id": "D2",
+    "ts": "2026-11-12T11:20:00Z",
+    "service": "rate-plans-api",
+    "type": "release",
+    "version": "v5.3.1",
+    "change": "Copy change on rate-plan descriptions",
+    "includes_migrations": [],
+    "author": "team-pricing"
+  }
+]

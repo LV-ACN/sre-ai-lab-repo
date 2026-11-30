@@ -1,0 +1,13 @@
+{
+  "incident_id": "INC-4833",
+  "service": "availability-api",
+  "environment": "prod-training",
+  "severity": "SEV2",
+  "fired_at": "2026-11-18T09:37:00Z",
+  "title": "availability-api p99 latency above 2s and 5xx above 5%",
+  "summary": "Room availability searches timing out on the booking site.",
+  "dependencies": [
+    "inventory-db (PostgreSQL)",
+    "EKS node group ng-app-a"
+  ]
+}
